@@ -1,0 +1,47 @@
+# Keil MDK-ARM / uVision 通用忽略规则
+
+# 编译输出目录（目标文件、可执行文件、库文件等）
+Objects/
+Listings/
+Output/
+Debug/
+Release/
+*.axf
+*.bin
+*.hex
+*.elf
+*.out
+*.map
+*.lst
+*.lnp
+*.crf
+*.o
+*.d
+*.dep
+*.i
+*.sct
+*.scr
+*.tra
+*.bak
+*.uvguix.*
+*.uvoptx
+*.uvopt
+*.plg
+*.htm
+*.log
+*.txt
+*.tmp
+*.uvproj.bak
+*.uvprojx.bak
+
+# 调试相关文件
+*.ini
+*.dbg
+*.srec
+*.mot
+
+# 其他常见临时文件
+*.swp
+*~
+.DS_Store
+Thumbs.db
